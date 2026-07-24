@@ -1,0 +1,70 @@
+/* --------------------- */
+/* base
+/* --------------------- */
+
+html{
+    font-size: 62.5%;
+}
+body{
+    font-size: 1.6rem;
+    letter-spacing: .05em;
+    color: #171717;
+    font-family: 'Noto Serif', 'Noto Serif JP', serif;
+}
+img{
+    width: 100%;
+    vertical-align: bottom;
+}
+.section-wrapper{
+    padding: 100px 0 700px;
+}
+.section-title{
+    max-width: 1000px;
+    color: #282F35;
+    font-size: 6rem;
+    font-style: italic;
+    margin: 0 auto 80px;
+padding: 0 20px;
+}
+.section-title::after{
+    content: "";
+    display: inline-block;
+    background-color: #282F35;
+    width: 200px;
+    height: 5px;
+    margin-left: 30px;
+    vertical-align: middle;
+}
+.section-inner{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+.section-bottom{
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 9rem;
+    opacity: .05;
+}
+.link-btn{
+    display: block;
+    width: 235px;
+    line-height: 60px;
+    margin: 0 auto 70px;
+    background-color: #f7d43f;
+    box-shadow: 0 0 6px #1b1310;
+    border-radius: 30px;
+    text-align: center;
+    color: #171717;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+.link-btn:hover{
+    opacity: .7;
+    transition: .3s;
+}
+
+/* --------------------- */
+/* header
+/* --------------------- */
