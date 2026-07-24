@@ -68,3 +68,51 @@ padding: 0 20px;
 /* --------------------- */
 /* header
 /* --------------------- */
+
+.header{
+    padding: 19px 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.header-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header a{
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+    font-weight: bold;
+    font-style: italic;
+}
+.header a:hover{
+    opacity: 0.7;
+    transition: .3s;
+}
+.site-title{
+    font-size: 2.6rem;
+}
+.nav-list{
+    display: flex;
+}
+.nav-item{
+    margin-right: 30px;
+}
+.nav-item:last-of-type{
+    margin-right: 0;
+}
+.burger-btn{
+    display: none;
+}
+
+/* --------------------- */
+/* first view
+/* --------------------- */
