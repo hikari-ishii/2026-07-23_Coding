@@ -171,3 +171,81 @@ padding: 0 20px;
 /* --------------------- */
 /* works
 /* --------------------- */
+
+.bg-works{
+    background-image: url(../img/works-bgi@2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.works-list{
+    max-width: 1000px;
+    margin: 0 auto 80px;
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.works-item{
+    width: 32%;
+    background-color: #fff;
+}
+.works-item a{
+    color: #141414;
+    text-decoration: none;
+}
+.works-list-text{
+    padding: 25px 20px;
+}
+
+/* --------------------- */
+/* service
+/* --------------------- */
+
+.service-list{
+    display: flex;
+}
+.service-item{
+    width: 33.3%;
+}
+.service-item.service1{
+    background-image: url(../img/service-img01@2x.jpg);
+}
+.service-item.service2{
+    background-image: url(../img/service-img02@2x.jpg);
+}
+.service-item.service3{
+    background-image: url(../img/service-img03@2x.jpg);
+}
+.service-item a{
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    line-height: 320px;
+    font-size: 4rem;
+    font-weight: bold;
+    font-style: italic;
+    transition: 3s;
+}
+.service-item a:hover{
+    background-color: rgba(40,47,53,.7);
+    transition: .3s;
+}
+
+/* --------------------- */
+/* contact
+/* --------------------- */
+
+.bg-contact{
+    background-image: url(../img/contact-bgi@2x.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.contact-text{
+    text-align: center;
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-shadow: 0 0 6px #1b1310;
+}
