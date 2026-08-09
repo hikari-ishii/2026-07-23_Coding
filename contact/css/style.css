@@ -87,7 +87,7 @@ img {
     background-color: #fff;
 }
 
-.sp-br{
+.sp-br {
     display: none;
 }
 
@@ -326,6 +326,12 @@ img {
 
     .section-title {
         padding: 0 4vw;
+        font-size: 3rem;
+        margin-bottom: 50px;
+    }
+
+    .section-title::after{
+        width: 90px;
     }
 
     .section-inner {
@@ -401,24 +407,53 @@ img {
         appearance: none;
     }
 
-    .sp-br{
+    .sp-br {
         display: block;
     }
+
+    .pc-br{
+        display: none;
+    }
+
     /* --------------------- */
     /* fv_sp
     /* --------------------- */
 
-    .main-copy{
+    .main-copy {
         top: 50%;
         left: 50%;
-        transform: translate(-50%,-50%);
+        transform: translate(-50%, -50%);
     }
-    .en-copy{
+
+    .en-copy {
         font-size: 9.8vw;
         white-space: nowrap;
     }
-    .jp-copy{
+
+    .jp-copy {
         font-size: 8vw;
+    }
+
+    /* --------------------- */
+    /* concept_sp
+    /* --------------------- */
+
+    .concept-lead{
+        font-size: 2rem;
+        margin-bottom: 32px;
+    }
+
+    .concept-content{
+        display: block;
+        margin-bottom: 40px;
+    }
+
+    .concept-text{
+        margin-bottom: 30px;
+    }
+
+    .concept-img-wrapper{
+        margin: 0;
     }
 
 
