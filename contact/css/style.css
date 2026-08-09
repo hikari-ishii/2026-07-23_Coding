@@ -103,6 +103,7 @@ img {
     z-index: 1;
     box-sizing: border-box;
     width: 100%;
+    transition: .3s;
 }
 
 .header-inner {
@@ -146,6 +147,14 @@ img {
     display: none;
 }
 
+.header.fixed{
+    position: fixed;
+    background-color: #282f35;
+    padding: 30px;
+    width: 100%;
+    transition: .3s;
+}
+
 /* --------------------- */
 /* first view
 /* --------------------- */
@@ -154,9 +163,14 @@ img {
     height: 100vh;
     min-height: 550px;
     position: relative;
-    background-image: url(../img/fv-bgi_01@2x.jpg);
     background-size: cover;
     background-position: center;
+}
+
+.fv img{
+    height: 100vh;
+    min-height: 550px;
+    object-fit: cover;
 }
 
 .main-copy {
@@ -175,6 +189,10 @@ img {
 .jp-copy {
     font-size: 4rem;
     text-align: center;
+}
+
+.slick-arrow{
+    display: none !important;
 }
 
 /* --------------------- */
@@ -321,7 +339,7 @@ img {
 /* --------------------- */
 
     .section-wrapper {
-        padding: 100px . 40px;
+        padding: 100px 0 40px;
     }
 
     .section-title {
@@ -372,7 +390,7 @@ img {
     }
 
     .nav-item {
-        margin-bottom: 0 0 30px;
+        margin: 0 0 30px;
     }
 
     .nav-item:last-of-type {
@@ -391,11 +409,29 @@ img {
         height: 3px;
         width: 30px;
         background-color: #fff;
+        transition: .3s;
     }
 
     .bar_top,
     .bar_mid {
         margin-bottom: 8px;
+    }
+
+    .burger-btn.cross .bar_top{
+        transform: rotate(45deg) translate(8px,8px);
+        transition: .3s;
+    }
+    .burger-btn.cross .bar_mid{
+        opacity: 0;
+        transition: .3s;
+    }
+    .burger-btn.cross .bar_bottom{
+        transform: rotate(-45deg) translate(8px,-8px);
+        transition: .3s;
+    }
+
+    body.noscroll{
+        overflow: hidden;
     }
 
     button {
@@ -476,23 +512,18 @@ img {
     /* service_sp
     /* --------------------- */
 
-    .service-list{
+    .service-list {
         display: block;
         margin-bottom: 40px;
     }
 
-    .service-item{
+    .service-item {
         width: 100%;
         margin-bottom: 30px;
     }
 
-    .service-item a{
+    .service-item a {
         line-height: 250px;
     }
-
-
-
-
-
 
 }
